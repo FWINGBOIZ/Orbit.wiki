@@ -28,4 +28,6 @@ Note from A. I don't think the mod should be ludicrously expensive until you get
 - Space suits (modular?)
 - Dimension mapped 1:1 w/ the overworld. Above the planet (and satellites layer?). Can build space stations. 
 - Satellite interactions.
-    Satellites should be able to interact with the world and with other satellites to allow for 'cold war' or pvp behavior. 
+    Satellites should be able to interact with the world and with other satellites to allow for 'cold war' or pvp behavior.
+- Space elevator
+    Prove Elon Musk wrong.
