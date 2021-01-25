@@ -16,6 +16,7 @@ Note from A. I don't think the mod should be ludicrously expensive until you get
 - Orbital management (keep track of and maneuver satellites, de-orbiting / refueling, etc).
 - Environmental impacts. 
     When you launch a rocket it should clear everything around and scorch the ground. A de-orbiting sat should punch a crater in the ground if it's big enough. 
+- Astronaut Monkeys: catch them, train them, send them on space missions
 
 ## Supporting bits
 ### Basic
@@ -27,6 +28,7 @@ Note from A. I don't think the mod should be ludicrously expensive until you get
 ### Advanced
 - Space suits (modular?)
 - Dimension mapped 1:1 w/ the overworld. Above the planet (and satellites layer?). Can build space stations. 
+- Space monkeys: new mob in space, on other planets, etc.
 - Satellite interactions.
     Satellites should be able to interact with the world and with other satellites to allow for 'cold war' or pvp behavior.
 - Space elevator
