@@ -8,6 +8,9 @@ Note from A. I don't think the mod should be ludicrously expensive until you get
 - Research / progress gate based on using lower tech?
 - Research computer to manage orbital/probes
 
+### Power Generation
+- Coal Generator
+
 ### Advanced
 - Orbitals
     - Satellite
